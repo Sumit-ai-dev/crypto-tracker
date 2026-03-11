@@ -3,7 +3,7 @@
 A comprehensive cryptocurrency tracking application with real-time market data, portfolio management, and advanced analytics.
 
 ## 🌐 Live Demo
-**[View Live Application](#)** 🚀 *(Link will be added after deployment)*
+**View Live Application:(https://crypto-tracker-demo.vercel.app/)** 🚀
 
 ## ✨ Features
 
